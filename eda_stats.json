@@ -1,0 +1,60 @@
+{
+  "n_rows": 708,
+  "n_features": 10,
+  "pass_rate": 0.5,
+  "mean_final_score": 58.771,
+  "mean_study_hours": 26.133,
+  "best_regressor": "Random Forest",
+  "best_classifier": "Random Forest",
+  "regression_metrics": {
+    "Random Forest": {
+      "MAE": 2.3075,
+      "RMSE": 3.3636,
+      "R2": 0.7468
+    },
+    "Gradient Boosting": {
+      "MAE": 2.615,
+      "RMSE": 3.5843,
+      "R2": 0.7153
+    },
+    "Linear Regression": {
+      "MAE": 3.4022,
+      "RMSE": 4.2101,
+      "R2": 0.6083
+    }
+  },
+  "classification_metrics": {
+    "Random Forest": {
+      "Accuracy": 0.8905,
+      "Precision": 0.8605,
+      "Recall": 0.9328,
+      "F1": 0.8946,
+      "ROC_AUC": 0.9575
+    },
+    "Logistic Regression": {
+      "Accuracy": 0.8251,
+      "Precision": 0.815,
+      "Recall": 0.8407,
+      "F1": 0.8259,
+      "ROC_AUC": 0.9069
+    }
+  },
+  "feature_importance": {
+    "num__Academic_Effort_Index": 0.35444,
+    "num__Attendance_Rate": 0.28009,
+    "num__Past_Exam_Scores": 0.17158,
+    "num__Engagement_Score": 0.07842,
+    "num__Study_Hours_per_Week": 0.02782,
+    "num__Support_Index": 0.02654,
+    "cat__Parental_Education_Level_Bachelors": 0.00908,
+    "cat__Parental_Education_Level_Masters": 0.00858,
+    "cat__Extracurricular_Activities_Yes": 0.00693,
+    "cat__Extracurricular_Activities_No": 0.00691,
+    "cat__Parental_Education_Level_PhD": 0.00652,
+    "cat__Parental_Education_Level_High School": 0.00599,
+    "cat__Gender_Male": 0.00596,
+    "cat__Gender_Female": 0.00538,
+    "cat__Internet_Access_at_Home_Yes": 0.00297,
+    "cat__Internet_Access_at_Home_No": 0.00278
+  }
+}
